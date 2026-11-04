@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "key": "aviso-porta-aberta",
+  "name": "Aviso de porta aberta",
+  "version": "1.0.0",
+  "description": "Avisa no celular quando uma porta, janela ou portão fica aberto por mais tempo do que deveria.",
+  "author": "MinhaSuite",
+  "items": [
+    {
+      "type": "blueprint",
+      "key": "aviso-porta-aberta",
+      "name": "Aviso de porta aberta",
+      "domain": "automation",
+      "mode": "restart",
+      "inputs": [
+        { "key": "sensor", "label": "Sensor de abertura", "type": "point", "filter": { "capability": ["contact", "gate"] } },
+        { "key": "tempo", "label": "Avisar depois de aberto por", "type": "duration", "default": "10m" },
+        { "key": "titulo", "label": "Título do aviso", "type": "text", "default": "Ficou aberto" }
+      ],
+      "definition": {
+        "triggers": [ { "type": "state", "point": { "!input": "sensor" }, "to": true, "for": { "!input": "tempo" } } ],
+        "actions": [
+          { "type": "notify", "title": { "!input": "titulo" }, "message": "{{ trigger.point }} continua aberto." }
+        ]
+      }
+    }
+  ]
+}

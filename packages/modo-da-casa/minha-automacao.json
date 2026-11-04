@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "key": "modo-da-casa",
+  "name": "Modo da casa",
+  "version": "1.0.0",
+  "description": "Um seletor Em casa / Fora / Noite / Férias e um modelo para desligar o que você escolher quando a casa fica no modo Fora.",
+  "author": "MinhaSuite",
+  "items": [
+    { "type": "helper", "key": "modo", "name": "Modo da casa", "helper": "select", "form": { "options_text": "Em casa, Fora, Noite, Férias" } },
+    {
+      "type": "blueprint",
+      "key": "ao-sair-desligar",
+      "name": "Ao sair de casa, desligar",
+      "domain": "automation",
+      "mode": "single",
+      "inputs": [
+        { "key": "modo", "label": "Modo da casa", "type": "point", "filter": { "capability": ["enum"] } },
+        { "key": "quando", "label": "Quando o modo virar", "type": "text", "default": "Fora" },
+        { "key": "alvo", "label": "O que desligar", "type": "point", "filter": { "capability": ["onoff", "dimmer"], "writable": true } }
+      ],
+      "definition": {
+        "triggers": [ { "type": "state", "point": { "!input": "modo" }, "to": { "!input": "quando" } } ],
+        "actions": [ { "type": "command", "point": { "!input": "alvo" }, "command": "off" } ]
+      }
+    }
+  ]
+}
