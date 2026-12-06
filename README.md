@@ -17,6 +17,13 @@ que entram nos registros que já existem na casa:
 | `dashboard` | painel pronto |
 | `device_map` | mapa de aparelho Tuya ou Xiaomi (códigos, propriedades) |
 | `card` | card de painel em JavaScript, que roda isolado num iframe e não comanda nada |
+| `automation` | automação pronta (por um blueprint ou pela definição), que entra desligada |
+| `scene` | cena gravada, que só roda quando a pessoa aciona |
+| `alert_rule` | regra de alerta, que avisa pelos canais padrão da instalação |
+
+Um **kit** é um pacote com papéis (`fields`: portão, bomba, câmeras…): na
+prévia, a pessoa diz qual aparelho da casa faz cada papel e o kit instala
+tudo de uma vez. Instalar não aciona nada.
 
 **Nunca código no servidor.** Pacote é só dado: cada item é validado pelo
 próprio registro e nada do pacote é executado no servidor da casa.
@@ -34,6 +41,7 @@ O formato completo do manifesto está em
 | [Luz por movimento](packages/luz-por-movimento) | acende com movimento e apaga depois de um tempo parado, opcionalmente só num horário |
 | [Aviso de porta aberta](packages/aviso-porta-aberta) | avisa no celular quando algo fica aberto além do tempo |
 | [Modo da casa](packages/modo-da-casa) | seletor Em casa / Fora / Noite / Férias e o modelo "ao sair, desligar" |
+| [Casa com portão, piscina e câmeras](packages/casa-portao-piscina-cameras) | kit: aviso e alerta de portão aberto, horário do filtro, cena Saindo de casa e painel com câmeras |
 
 ## Instalar sem o catálogo
 
