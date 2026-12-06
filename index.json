@@ -28,6 +28,15 @@
       "author": "MinhaSuite",
       "tags": ["modo", "helper", "blueprint"],
       "official": true
+    },
+    {
+      "key": "casa-portao-piscina-cameras",
+      "name": "Casa com portão, piscina e câmeras",
+      "description": "Kit de casa: aviso e alerta de portão aberto, horário do filtro da piscina, cena Saindo de casa e um painel com portão, bomba e câmeras. Você escolhe os aparelhos de cada papel; nada é acionado ao instalar.",
+      "url": "https://github.com/minhasuite/minha-automacao-marketplace/tree/main/packages/casa-portao-piscina-cameras",
+      "author": "MinhaSuite",
+      "tags": ["kit", "portão", "piscina", "câmeras"],
+      "official": true
     }
   ]
 }
