@@ -42,6 +42,9 @@ O formato completo do manifesto está em
 | [Aviso de porta aberta](packages/aviso-porta-aberta) | avisa no celular quando algo fica aberto além do tempo |
 | [Modo da casa](packages/modo-da-casa) | seletor Em casa / Fora / Noite / Férias e o modelo "ao sair, desligar" |
 | [Casa com portão, piscina e câmeras](packages/casa-portao-piscina-cameras) | kit: aviso e alerta de portão aberto, horário do filtro, cena Saindo de casa e painel com câmeras |
+| [Loja pequena](packages/loja-pequena) | kit: luzes da vitrine por horário, aviso de porta aberta e de movimento fora do horário, alerta de porta esquecida aberta e painel com câmeras |
+| [Apartamento](packages/apartamento) | kit: alerta de porta de entrada aberta, cena Saindo de casa (luzes e ar-condicionado) e painel |
+| [Galpão ou oficina](packages/galpao-oficina) | kit: alerta de motor ou bomba ligado há tempo demais, de porta aberta e de temperatura alta, e painel |
 
 ## Instalar sem o catálogo
 
