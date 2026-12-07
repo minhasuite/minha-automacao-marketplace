@@ -37,6 +37,33 @@
       "author": "MinhaSuite",
       "tags": ["kit", "portão", "piscina", "câmeras"],
       "official": true
+    },
+    {
+      "key": "loja-pequena",
+      "name": "Loja pequena",
+      "description": "Kit de loja: luzes da vitrine por horário, aviso de porta aberta e de movimento fora do horário e um painel com porta, vitrine e câmeras. Você escolhe os aparelhos de cada papel; nada é acionado ao instalar.",
+      "url": "https://github.com/minhasuite/minha-automacao-marketplace/tree/main/packages/loja-pequena",
+      "author": "MinhaSuite",
+      "tags": ["kit", "loja", "vitrine", "câmeras"],
+      "official": true
+    },
+    {
+      "key": "apartamento",
+      "name": "Apartamento",
+      "description": "Kit de apartamento: alerta de porta de entrada aberta, cena Saindo de casa que desliga luzes e ar-condicionado e um painel. Você escolhe os aparelhos de cada papel; nada é acionado ao instalar.",
+      "url": "https://github.com/minhasuite/minha-automacao-marketplace/tree/main/packages/apartamento",
+      "author": "MinhaSuite",
+      "tags": ["kit", "apartamento", "luz", "cena"],
+      "official": true
+    },
+    {
+      "key": "galpao-oficina",
+      "name": "Galpão ou oficina",
+      "description": "Kit de galpão ou oficina: alerta de motor ou bomba ligado há tempo demais, de porta aberta e de temperatura alta, e um painel. Você escolhe os aparelhos de cada papel; nada é acionado ao instalar.",
+      "url": "https://github.com/minhasuite/minha-automacao-marketplace/tree/main/packages/galpao-oficina",
+      "author": "MinhaSuite",
+      "tags": ["kit", "galpão", "oficina", "motor"],
+      "official": true
     }
   ]
 }
